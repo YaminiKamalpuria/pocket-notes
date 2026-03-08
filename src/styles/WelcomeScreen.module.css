@@ -1,0 +1,51 @@
+.welcome {
+  height: 100%;               /* fill the rightPanel */
+  width: 100%;
+  background-color: #dce3f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 20px 20px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  justify-content: center;
+}
+
+.heroSvg {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+}
+
+.heading {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0;
+  text-align: center;
+}
+
+.subtext {
+  font-size: 0.9rem;
+  color: #4a4a6a;
+  text-align: center;
+  line-height: 1.6;
+  max-width: 380px;
+  margin: 0;
+}
+
+.footer {
+  font-size: 0.8rem;
+  color: #6a6a8a;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 10px;
+}
